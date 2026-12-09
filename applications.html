@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en" data-route="applications" data-time="noon">
+  <head>
+    <meta charset="UTF-8" />
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Applications — ALCHEMIST</title>
+    <meta name="description" content="Software, tools and products from ALCHEMIST." />
+    <meta name="theme-color" content="#fdfdfb" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <script type="module" crossorigin src="./assets/main-DKDBzN8z.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/main-DOWbzN7s.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    
+    <header class="site-header">
+      <div class="site-header__brand">
+        <a class="wordmark" href="./">Alchemist</a>
+        <span class="site-header__where" aria-hidden="true">Applications</span>
+      </div>
+
+      <!-- The menu is a native popover, so it opens and closes without JavaScript. -->
+      <button class="menu-toggle" type="button" popovertarget="site-menu">
+        <span class="menu-toggle__open">
+          <svg class="icon" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5.5h14M2 9h14M2 12.5h14" /></svg>
+          <span class="visually-hidden">Menu</span>
+        </span>
+        <span class="menu-toggle__close">
+          <svg class="icon" viewBox="0 0 18 18" aria-hidden="true"><path d="m4 4 10 10M14 4 4 14" /></svg>
+          <span class="visually-hidden">Close</span>
+        </span>
+      </button>
+
+      <nav class="site-nav" id="site-menu" aria-label="Primary" popover>
+        <ul class="site-nav__list" role="list">
+      <li><a class="site-nav__link" href="./">Home</a></li>
+      <li><a class="site-nav__link" href="about">About</a></li>
+      <li><a class="site-nav__link" href="engineering">Engineering</a></li>
+      <li><a class="site-nav__link" href="applications" aria-current="page">Applications</a></li>
+      <li><a class="site-nav__link" href="explorations">Explorations</a></li>
+      <li><a class="site-nav__link" href="creative-lab">Creative Lab</a></li>
+      <li><a class="site-nav__link" href="connect">Connect</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main" tabindex="-1">
+      
+    <header class="page-opener">
+      <div class="container page-opener__inner">
+        <p class="page-opener__index label"><span aria-hidden="true">03</span> Applications</p>
+        <h1 class="page-opener__title">Ideas made useful.</h1>
+        <p class="page-opener__lead">Software, tools and products, each with its purpose, the problem it addresses and how it was built.</p>
+        
+      </div>
+    </header>
+
+      <section class="studio" aria-label="Applications">
+        <div class="container studio__inner">
+          
+        <article class="product product--featured" data-reveal data-glyph-host>
+          <div class="product__preview" style="--glyph-tone: var(--tone-teal)"><svg class="glyph" viewBox="0 0 40 40" width="120" height="120" aria-hidden="true" focusable="false"><path class="glyph__grid" d="M0 0H40M0 5H40M0 10H40M0 15H40M0 20H40M0 25H40M0 30H40M0 35H40M0 40H40" /><path class="glyph__piece" d="M6 33H24V36H6Z" style="--from: 0px 6px; --delay: 0ms" /><path class="glyph__piece" d="M16.7 31.61L21.7 17.61L18.3 16.39L13.3 30.39Z" style="--from: -6px 4px; --delay: 120ms" /><circle class="glyph__piece" cx="15" cy="31" r="3.4" style="--delay: 200ms" /><g class="glyph__act" data-act="swing" style="--act-delay: 0ms; --repeat: 1; --origin: 20px 17px; --turn: 18deg"><path class="glyph__piece" d="M20.64 18.35L31.14 13.35L29.86 10.65L19.36 15.65Z" style="--from: 6px -4px; --delay: 280ms" /></g><g class="glyph__act" data-act="swing" style="--act-delay: 0ms; --repeat: 1; --origin: 20px 17px; --turn: 18deg"><path class="glyph__piece" d="M30 8.5H35V10.2H31.8V13.8H35V15.5H30Z" style="--from: 8px -4px; --delay: 380ms" /></g><circle class="glyph__piece glyph__piece--lit" cx="20" cy="17" r="3.2" style="--delay: 450ms" /></svg></div>
+          <div class="product__body">
+            <p class="product__status label">Shipped</p>
+            <h2 class="product__name">Surgical FHIR Pipeline </h2>
+            <p class="product__purpose">Maps synthetic robotic-surgery telemetry to FHIR R4B, and reports the 20% that is not exchangeable.</p>
+            <dl class="product__details">
+              <div class="product__detail">
+                <dt class="label">The problem</dt>
+                <dd>Device data loses meaning on its way into a clinical record. A pipeline that reports 100% is either being fed clean data or hiding what it dropped.</dd>
+              </div>
+              <div class="product__detail">
+                <dt class="label">Capabilities</dt>
+                <dd><ul class="product__capabilities" role="list"><li>A FHIR REST API over the mapped cases</li><li>Every lossy mapping is logged, never hidden</li><li>Terminology bindings stay marked provisional until they are verified</li><li>A Provenance record for every case</li></ul></dd>
+              </div>
+              
+              <div class="product__detail">
+                <dt class="label">Built with</dt>
+                <dd><ul class="product__stack" role="list"><li>Python</li><li>FastAPI</li><li>FHIR R4B</li><li>LOINC</li><li>SNOMED CT</li></ul></dd>
+              </div>
+            </dl>
+            <p class="product__links">
+              <a class="product__link label" href="https://smahanti8.github.io/surgical-fhir-pipeline/" target="_blank" rel="noopener noreferrer">Open the demo<span class="visually-hidden"> (opens in a new tab)</span> <span class="arrow" aria-hidden="true"></span></a>
+              <a class="product__link label" href="https://github.com/smahanti8/surgical-fhir-pipeline" target="_blank" rel="noopener noreferrer">Source code<span class="visually-hidden"> (opens in a new tab)</span> <span class="arrow" aria-hidden="true"></span></a>
+            </p>
+          </div>
+        </article>
+          <div class="studio__grid">
+        <article class="product" data-reveal data-glyph-host>
+          <div class="product__preview" style="--glyph-tone: var(--tone-ocean)"><svg class="glyph" viewBox="0 0 40 40" width="120" height="120" aria-hidden="true" focusable="false"><path class="glyph__grid" d="M0 0H40M0 5H40M0 10H40M0 15H40M0 20H40M0 25H40M0 30H40M0 35H40M0 40H40" /><path class="glyph__piece" d="M5 6H35V11H5Z" style="--from: 0px -6px; --delay: 0ms" /><g class="glyph__act" data-act="light" style="--act-delay: 0ms; --repeat: 1"><path class="glyph__piece" d="M5 14H13V19H5ZM16 14H24V19H16ZM27 14H35V19H27Z" style="--from: -6px 0px; --delay: 120ms" /><path class="glyph__piece glyph__piece--lit glyph__glow" d="M5 14H13V19H5ZM16 14H24V19H16ZM27 14H35V19H27Z" style="--from: -6px 0px; --delay: 120ms" /></g><g class="glyph__act" data-act="light" style="--act-delay: 150ms; --repeat: 1"><path class="glyph__piece" d="M5 22H13V27H5ZM27 22H35V27H27Z" style="--from: 6px 0px; --delay: 220ms" /><path class="glyph__piece glyph__piece--lit glyph__glow" d="M5 22H13V27H5ZM27 22H35V27H27Z" style="--from: 6px 0px; --delay: 220ms" /></g><g class="glyph__act" data-act="light" style="--act-delay: 300ms; --repeat: 1"><path class="glyph__piece" d="M5 30H13V35H5ZM16 30H24V35H16ZM27 30H35V35H27Z" style="--from: -6px 0px; --delay: 320ms" /><path class="glyph__piece glyph__piece--lit glyph__glow" d="M5 30H13V35H5ZM16 30H24V35H16ZM27 30H35V35H27Z" style="--from: -6px 0px; --delay: 320ms" /></g><g class="glyph__act" data-act="pulse" style="--act-delay: 450ms; --repeat: 1; --origin: 20px 24.5px; --scale: 1.3 1.3"><path class="glyph__piece glyph__piece--lit" d="M16 22H24V27H16Z" style="--delay: 450ms" /></g></svg></div>
+          <div class="product__body">
+            <p class="product__status label">Shipped</p>
+            <h2 class="product__name">RecallWise </h2>
+            <p class="product__purpose">An agent that explains FDA device recalls, and proves every number against SQL.</p>
+            <dl class="product__details">
+              <div class="product__detail">
+                <dt class="label">The problem</dt>
+                <dd>A count says that recalls rose, not why. In its own data, one product code’s 54 recall records in a year were a single event from a single firm.</dd>
+              </div>
+              <div class="product__detail">
+                <dt class="label">Capabilities</dt>
+                <dd><ul class="product__capabilities" role="list"><li>Every number cites the SQL result behind it</li><li>An evaluator written as plain code, not a model, re-reads each cited result</li><li>An answer it cannot verify is never printed</li><li>A replay of recorded runs that needs no keys</li></ul></dd>
+              </div>
+              
+              <div class="product__detail">
+                <dt class="label">Built with</dt>
+                <dd><ul class="product__stack" role="list"><li>Python</li><li>SQL</li><li>openFDA</li><li>Zetaris</li><li>NVIDIA Nemotron</li><li>Docker</li></ul></dd>
+              </div>
+            </dl>
+            <p class="product__links">
+              <a class="product__link label" href="https://smahanti8.github.io/device-recall-explainer/" target="_blank" rel="noopener noreferrer">Open the demo<span class="visually-hidden"> (opens in a new tab)</span> <span class="arrow" aria-hidden="true"></span></a>
+              <a class="product__link label" href="https://github.com/smahanti8/device-recall-explainer" target="_blank" rel="noopener noreferrer">Source code<span class="visually-hidden"> (opens in a new tab)</span> <span class="arrow" aria-hidden="true"></span></a>
+            </p>
+          </div>
+        </article>
+        <article class="product" data-reveal data-glyph-host>
+          <div class="product__preview" style="--glyph-tone: var(--tone-violet)"><svg class="glyph" viewBox="0 0 40 40" width="120" height="120" aria-hidden="true" focusable="false"><path class="glyph__grid" d="M0 0H40M0 5H40M0 10H40M0 15H40M0 20H40M0 25H40M0 30H40M0 35H40M0 40H40" /><path class="glyph__piece" d="M17 9.5H34V11.5H17ZM17 19H30V21H17ZM17 28.5H34V30.5H17Z" style="--from: 8px 0px; --delay: 0ms" /><g class="glyph__act" data-act="pulse" style="--act-delay: 0ms; --repeat: 1; --origin: 9.5px 10.5px; --scale: 1.25 1.25"><path class="glyph__piece glyph__piece--lit" d="M6 7H13V14H6Z" style="--from: -6px 0px; --delay: 150ms" /></g><g class="glyph__act" data-act="pulse" style="--act-delay: 200ms; --repeat: 1; --origin: 9.5px 20px; --scale: 1.25 1.25"><path class="glyph__piece glyph__piece--lit" d="M6 16.5H13V23.5H6Z" style="--from: -6px 0px; --delay: 250ms" /></g><path class="glyph__piece" d="M6 26H13V33H6ZM7.6 27.6H11.4V31.4H7.6Z" style="--from: -6px 0px; --delay: 350ms" /></svg></div>
+          <div class="product__body">
+            <p class="product__status label">In progress</p>
+            <h2 class="product__name">Prior Auth Agent </h2>
+            <p class="product__purpose">Drafts prior-authorization determinations that can be audited, criterion by criterion.</p>
+            <dl class="product__details">
+              <div class="product__detail">
+                <dt class="label">The problem</dt>
+                <dd>A drafted denial anchors the reviewer. So the agent never drafts one: it approves or reports insufficient evidence, and a person makes any adverse decision.</dd>
+              </div>
+              <div class="product__detail">
+                <dt class="label">Capabilities</dt>
+                <dd><ul class="product__capabilities" role="list"><li>No citation, no claim: a criterion is met only with a policy quote and a FHIR citation</li><li>A deterministic confidence gate, not the model, decides what goes to human review</li><li>A tamper-evident, hash-chained audit log</li><li>A read-only MCP server over the policy corpus</li></ul></dd>
+              </div>
+              
+              <div class="product__detail">
+                <dt class="label">Built with</dt>
+                <dd><ul class="product__stack" role="list"><li>Python</li><li>LangGraph</li><li>ChromaDB</li><li>FHIR</li><li>MCP</li></ul></dd>
+              </div>
+            </dl>
+            <p class="product__links">
+              <a class="product__link label" href="https://smahanti8.github.io/prior-auth-agent/" target="_blank" rel="noopener noreferrer">Open the demo<span class="visually-hidden"> (opens in a new tab)</span> <span class="arrow" aria-hidden="true"></span></a>
+              <a class="product__link label" href="https://github.com/smahanti8/prior-auth-agent" target="_blank" rel="noopener noreferrer">Source code<span class="visually-hidden"> (opens in a new tab)</span> <span class="arrow" aria-hidden="true"></span></a>
+            </p>
+          </div>
+        </article>
+        <article class="product" data-reveal>
+          <div class="product__preview">
+    <svg class="poster" viewBox="0 0 600 600" fill="none" aria-hidden="true">
+      <defs>
+        <radialGradient id="preview-3-glow">
+          <stop offset="0" style="stop-color: var(--tone-peach)" />
+          <stop offset="1" style="stop-color: var(--tone-peach); stop-opacity: 0" />
+        </radialGradient>
+        <radialGradient id="preview-3-pearl" cx="0.36" cy="0.3" r="0.85">
+          <stop offset="0" style="stop-color: var(--tone-pearl)" />
+          <stop offset="0.6" style="stop-color: var(--tone-lavender)" />
+          <stop offset="1" style="stop-color: var(--tone-sky)" />
+        </radialGradient>
+        <linearGradient id="preview-3-warm">
+          <stop offset="0" style="stop-color: var(--tone-amber)" />
+          <stop offset="0.5" style="stop-color: var(--tone-coral)" />
+          <stop offset="1" style="stop-color: var(--tone-rose)" />
+        </linearGradient>
+        <linearGradient id="preview-3-cool">
+          <stop offset="0" style="stop-color: var(--tone-violet)" />
+          <stop offset="0.5" style="stop-color: var(--tone-ocean)" />
+          <stop offset="1" style="stop-color: var(--tone-teal)" />
+        </linearGradient>
+        <linearGradient id="preview-3-fresh">
+          <stop offset="0" style="stop-color: var(--tone-teal)" />
+          <stop offset="0.5" style="stop-color: var(--tone-emerald)" />
+          <stop offset="1" style="stop-color: var(--tone-amber)" />
+        </linearGradient>
+      </defs>
+      <g class="poster__art">
+        <circle cx="300" cy="300" r="290" fill="url(#preview-3-glow)" opacity="0.5" />
+        <g class="poster__orbits">
+          <ellipse cx="300" cy="300" rx="352" ry="118" transform="rotate(-16 300 300)" />
+          <ellipse cx="300" cy="300" rx="318" ry="150" transform="rotate(22 300 300)" />
+          <ellipse cx="300" cy="300" rx="280" ry="62" transform="rotate(58 300 300)" />
+        </g>
+        <g class="poster__ribbons">
+          <ellipse cx="300" cy="300" rx="214" ry="84" transform="rotate(-30 300 300)" stroke="url(#preview-3-warm)" />
+          <ellipse cx="300" cy="300" rx="214" ry="84" transform="rotate(30 300 300)" stroke="url(#preview-3-cool)" />
+          <ellipse cx="300" cy="300" rx="214" ry="84" transform="rotate(90 300 300)" stroke="url(#preview-3-fresh)" />
+        </g>
+        <circle cx="300" cy="300" r="62" fill="url(#preview-3-pearl)" />
+        <g transform="rotate(-16 300 300)">
+          <circle cx="588" cy="368" r="9" fill="url(#preview-3-warm)" />
+          <circle cx="-19" cy="250" r="6" fill="url(#preview-3-cool)" />
+        </g>
+        <g transform="rotate(22 300 300)">
+          <circle cx="459" cy="170" r="7" fill="url(#preview-3-fresh)" />
+          <circle cx="56" cy="396" r="10" fill="url(#preview-3-warm)" />
+        </g>
+        <g transform="rotate(58 300 300)">
+          <circle cx="576" cy="311" r="6" fill="url(#preview-3-cool)" />
+        </g>
+      </g>
+    </svg></div>
+          <div class="product__body">
+            
+            <h2 class="product__name">ALCHEMIST </h2>
+            <p class="product__purpose">This website: a personal universe of engineering, technology, creativity and exploration.</p>
+            <dl class="product__details">
+              <div class="product__detail">
+                <dt class="label">The problem</dt>
+                <dd>Presenting technical and creative work as one connected experience rather than a list of links.</dd>
+              </div>
+              <div class="product__detail">
+                <dt class="label">Capabilities</dt>
+                <dd><ul class="product__capabilities" role="list"><li>A real-time glass sculpture, rendered with Three.js and custom shaders</li><li>Entrance, scroll and pointer choreography with GSAP</li><li>Seven prerendered pages with smooth in-place transitions between them</li><li>Fully readable without JavaScript or WebGL, and respectful of reduced motion</li></ul></dd>
+              </div>
+              
+              <div class="product__detail">
+                <dt class="label">Built with</dt>
+                <dd><ul class="product__stack" role="list"><li>Vite</li><li>TypeScript</li><li>Three.js</li><li>GLSL</li><li>GSAP</li></ul></dd>
+              </div>
+            </dl>
+          </div>
+        </article>
+          </div>
+        </div>
+      </section>
+    </main>
+    
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <div class="site-footer__identity">
+          <p class="wordmark">Alchemist</p>
+          <p class="site-footer__name">Subha Mahanti</p>
+          <p class="site-footer__roles">Engineer · Technologist · Builder · Explorer</p>
+        </div>
+        <nav class="site-footer__nav" aria-label="Footer">
+          <ul class="site-footer__list" role="list">
+      <li><a class="site-footer__link" href="./">Home</a></li>
+      <li><a class="site-footer__link" href="about">About</a></li>
+      <li><a class="site-footer__link" href="engineering">Engineering</a></li>
+      <li><a class="site-footer__link" href="applications" aria-current="page">Applications</a></li>
+      <li><a class="site-footer__link" href="explorations">Explorations</a></li>
+      <li><a class="site-footer__link" href="creative-lab">Creative Lab</a></li>
+      <li><a class="site-footer__link" href="connect">Connect</a></li>
+          </ul>
+        </nav>
+        <div class="site-footer__end">
+          <p class="site-footer__tagline">Ideas into experiences.</p>
+          <p class="site-footer__links">
+            <a class="site-footer__link" href="https://github.com/smahanti8" target="_blank" rel="noopener noreferrer">GitHub<span class="visually-hidden"> (opens in a new tab)</span></a>
+            <a class="site-footer__link" href="#main">Back to top <span aria-hidden="true">↑</span></a>
+          </p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

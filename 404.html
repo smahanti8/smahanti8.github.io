@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en" data-route="not-found" data-time="sunrise">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      (function () {
+        var root = location.hostname.endsWith('.github.io') ? '/' : '/';
+        var base = document.createElement('base');
+        base.href = root;
+        document.head.appendChild(base);
+        var name = location.pathname.slice(root.length).replace(/\/$/, '');
+        if (location.pathname.endsWith('/') && ["about","engineering","applications","explorations","creative-lab","library","connect"].indexOf(name) !== -1) {
+          location.replace(root + name + location.search + location.hash);
+        }
+      })();
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Not found — ALCHEMIST</title>
+    <meta name="description" content="This page does not exist." />
+    <meta name="theme-color" content="#fbf9f5" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <script type="module" crossorigin src="./assets/main-DKDBzN8z.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/main-DOWbzN7s.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    
+    <header class="site-header">
+      <div class="site-header__brand">
+        <a class="wordmark" href="./">Alchemist</a>
+        <span class="site-header__where" aria-hidden="true"></span>
+      </div>
+
+      <!-- The menu is a native popover, so it opens and closes without JavaScript. -->
+      <button class="menu-toggle" type="button" popovertarget="site-menu">
+        <span class="menu-toggle__open">
+          <svg class="icon" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5.5h14M2 9h14M2 12.5h14" /></svg>
+          <span class="visually-hidden">Menu</span>
+        </span>
+        <span class="menu-toggle__close">
+          <svg class="icon" viewBox="0 0 18 18" aria-hidden="true"><path d="m4 4 10 10M14 4 4 14" /></svg>
+          <span class="visually-hidden">Close</span>
+        </span>
+      </button>
+
+      <nav class="site-nav" id="site-menu" aria-label="Primary" popover>
+        <ul class="site-nav__list" role="list">
+      <li><a class="site-nav__link" href="./">Home</a></li>
+      <li><a class="site-nav__link" href="about">About</a></li>
+      <li><a class="site-nav__link" href="engineering">Engineering</a></li>
+      <li><a class="site-nav__link" href="applications">Applications</a></li>
+      <li><a class="site-nav__link" href="explorations">Explorations</a></li>
+      <li><a class="site-nav__link" href="creative-lab">Creative Lab</a></li>
+      <li><a class="site-nav__link" href="connect">Connect</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <section class="not-found">
+        <div class="container not-found__inner">
+          <p class="not-found__code label">404</p>
+          <h1 class="not-found__title">This path leads nowhere, yet.</h1>
+          <p class="not-found__lead">The page you were looking for does not exist. Every road below does.</p>
+          <a class="not-found__home label" href="./">Return home <span class="arrow" aria-hidden="true"></span></a>
+          <ul class="not-found__list" role="list"><li><a class="not-found__link" href="about">About</a></li><li><a class="not-found__link" href="engineering">Engineering</a></li><li><a class="not-found__link" href="applications">Applications</a></li><li><a class="not-found__link" href="explorations">Explorations</a></li><li><a class="not-found__link" href="creative-lab">Creative Lab</a></li><li><a class="not-found__link" href="connect">Connect</a></li></ul>
+        </div>
+      </section>
+    </main>
+    
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <div class="site-footer__identity">
+          <p class="wordmark">Alchemist</p>
+          <p class="site-footer__name">Subha Mahanti</p>
+          <p class="site-footer__roles">Engineer · Technologist · Builder · Explorer</p>
+        </div>
+        <nav class="site-footer__nav" aria-label="Footer">
+          <ul class="site-footer__list" role="list">
+      <li><a class="site-footer__link" href="./">Home</a></li>
+      <li><a class="site-footer__link" href="about">About</a></li>
+      <li><a class="site-footer__link" href="engineering">Engineering</a></li>
+      <li><a class="site-footer__link" href="applications">Applications</a></li>
+      <li><a class="site-footer__link" href="explorations">Explorations</a></li>
+      <li><a class="site-footer__link" href="creative-lab">Creative Lab</a></li>
+      <li><a class="site-footer__link" href="connect">Connect</a></li>
+          </ul>
+        </nav>
+        <div class="site-footer__end">
+          <p class="site-footer__tagline">Ideas into experiences.</p>
+          <p class="site-footer__links">
+            <a class="site-footer__link" href="https://github.com/smahanti8" target="_blank" rel="noopener noreferrer">GitHub<span class="visually-hidden"> (opens in a new tab)</span></a>
+            <a class="site-footer__link" href="#main">Back to top <span aria-hidden="true">↑</span></a>
+          </p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
